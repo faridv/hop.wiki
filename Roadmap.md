@@ -2,6 +2,10 @@
 
     I've seen some receivers don't show anything at all, using LogRocket and related tools didn't help much. So I think it is better to have a stand-alone developer console which is not entirely dependent to the project.
 
+* **l18n Support**
+
+    Applications should have the ability to change the language. Keywords and other strings and their translations will be available in stand-alone json (or whatever) files and are included in project on build time or later using an XHR request.
+
 * **TV-specific key codes and settings**
 
     It seems that some receivers have different configurations and even key codes seem to differ from a device to another, so I guess it's better to have a config file for major device models.
