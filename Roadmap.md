@@ -16,7 +16,8 @@
 
 * **Make modules more dynamic**
 
-    Currently a developer needs to register his/her module in multiple places, I think making module loading and handling more dynamic is better.
+~~    Currently a developer needs to register his/her module in multiple places, I think making module loading and handling more dynamic is better.~~
+_Modules are only needed to be registered in `modules.ts` file in `src` folder and enables in `config.json`. Alternatively HOP-CLI can do all that for you._
 
 * **Modules or Components?**
 
